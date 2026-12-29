@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 백제 04 · 황칠철기 한손창 (기병 창) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Baekje Hwanggil-cheolgi one-handed cavalry spear: silver leaf-shaped iron spearhead with a raised central ridge and sharp point, yellow-lacquered riveted socket collar (mokgit) with brass rivets, a muted deep crimson swallow-tail pennant with a thin gold cord border tied under the collar with a crimson cord wrap, straight solid oak shaft, aged-bronze butt cap with a small pointed finial; single spear upright. solid thickness, single complete weapon only, straight solid shaft (extend length in Blender), flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, second spear, bent shaft, curved shaft, broken shaft, detached head, multiple heads, sword
+=== 여기까지 ===
+
+■ 입력 권장 파일: 04_백제_황칠철기_한손창_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 한손 기병 창 (황칠철기)
+적용      : 황칠철기 기병 창 (4T 백제 기졸 → 5T 달솔 기병 → 6T 명광 중기병 → 7T 황칠철기 · 6T 명광 중기병 공유)
+소스 파일 : downloads/weapons-reboot-20261229/baekje/04_백제_황칠철기_한손창_pickle.png (PNG · 28deab0caa15937a…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 691,976 bytes · SHA-256 28deab0caa15937a5b941c0c9539632e3c73abc9e066eb558094991247ad0436
+
+■ 3D 변환 메모
+   - **직선 자루 — 블렌더에서 자루만 길이 기준에 맞게 늘인다. 창날·목깃·깃발·꽁무니는 그대로 둔다.**
+   - 길이 기준: 보병 창·장창 2~2.5m · 기마창 라인 3.5~5m (README §7). 깃발은 별도 얇은 판/천 메시로 분리하면 접기·흔들림에 유리.
+   - 깃발·감개·목깃·자루·꽁무니 분리.
+
+■ 비고
+   - 은빛 리프형 창날 + 황칠 리벳 목깃 · 무광 진홍 제비꼬리 깃발(얇은 금끈 테두리) + 진홍 감개 · 참나무 자루 · 청동 꽁무니.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 04_백제_황칠철기_한손창_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

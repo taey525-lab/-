@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 신라 02 · 귀족 환두대도 (삼파) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Silla nobleman's ring-pommel straight single-edged sword shown upright beside its scabbard: Korean Three Kingdoms straight single-edged blade with flush narrow collar sleeve (byeongyeon-geumgu), NO Japanese disc tsuba guard, slim satin silver-steel blade with a clean diagonal chisel tip; round silver-iron ring pommel with a flat triple-leaf (sampa) three-swirl openwork motif inside; one-handed grip in deep navy blue cord X-wrap; navy blue lacquered wooden scabbard with a silver-iron throat band, two silver-iron bands with suspension rings, a navy cord tie with two tassels, and a silver-iron chape; blade on the left, scabbard on the right, both vertical. solid thickness, single complete weapon set only, true straight blade and straight scabbard geometry as pictured, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, Japanese disc tsuba, round disc guard, crossguard, curved katana blade, wakizashi, serrated edge, second blade, loose hilt
+=== 여기까지 ===
+
+■ 입력 권장 파일: 02_신라_귀족_환두대도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 한손 외날 직도 + 칼집 (귀족 환두대도 · 삼파)
+적용      : 귀족·지휘부 한손 직도 · 7T 기마 국선 주 병기
+소스 파일 : downloads/weapons-reboot-20261229/silla/02b_신라_귀족_환두대도_고증샤프_pickle.png (PNG · 2099e1325c4962b4…)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 578,571 bytes · SHA-256 2099e1325c4962b4eba7119533cd1528ff8c5a7d5a818e0088fb1590fa854781
+
+■ 3D 변환 메모
+   - 환두 삼파 고리는 별도 메시·은철 재질로 떼는 편이 좋다. 칼집은 별도 오브젝트로 분리.
+   - 7T 기마 국선은 이 한손검 + `07 기마활` + `08 기마창` 구성이 기본.
+
+■ 비고
+   - 원반 코등이 제거 → 일체형 은철 칼목·슬림. 은철 **삼파(세 잎)** 환두 유지.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 02_신라_귀족_환두대도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

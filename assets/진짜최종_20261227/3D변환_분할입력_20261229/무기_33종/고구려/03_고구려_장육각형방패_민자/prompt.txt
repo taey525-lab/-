@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 고구려 03 · 장육각형 방패 (민자 · 삼한 방패 겸용) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Goguryeo tall hexagonal wooden plank shield (jang-yukgakhyeong bangpae), an elongated vertical hexagon with pointed top and bottom and straight long sides, about 100 x 45 cm proportion: matte black lacquered vertical wooden planks with a deep burgundy painted inner border band, blackened steel rim border with evenly spaced round rivets and riveted corner plates at all six corners, completely plain face with NO boss, NO emblem and NO ornament. solid thickness, solid flat-backed wooden plank shield with metal rim, no boss, ready for handle/grip attachment in Blender, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, boss, emblem, three-legged crow, bird ornament, painted pattern, arm strap, hand grip, human arm, round shield, domed or curved shield, leather cover on front
+=== 여기까지 ===
+
+■ 입력 권장 파일: 03_고구려_장육각형방패_민자_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 장육각형 목제 방패 (민자)
+적용      : 고구려 방패 보병 전반 · 범용 【신병】 삼한 방패 겸용(재활용)
+소스 파일 : downloads/weapons-reboot-20261229/goguryeo/03b_고구려_장육각형방패_민자_pickle.png (PNG · 8cc35f5bf8b90258…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 833,316 bytes · SHA-256 8cc35f5bf8b90258d08160919494fbebfd01c26bacf4e7e048fd860dad70e511
+
+■ 3D 변환 메모
+   - 뒷면 손잡이·팔걸이·끈은 이미지에 없다 → Blender에서 부착한다. 앞면은 완전한 평면 판 + 철테로 두고, 뒷면 판 두께만 확보한다.
+   - 방패 길이 기준: 상위(5~7T) 약 100cm · 하위(1~4T) 약 75cm (삼국-에셋-고증-레퍼런스 §2-4). 이 장육각형 방패는 약 100×45cm 비율.
+
+■ 비고
+   - 19:17 "삼족오 너무 밤티나요" → 중심 위 묵은 청동 **삼족오를 완전히 제거한 민자본**(로컬 `03b`)으로 교체. 보스·장식 없이 판면과 능선만 남았다.
+   - **삼한 방패(범용 【신병】)는 새로 뽑지 않고 이 파일을 그대로 재활용**한다. 그래서 삼한 방패도 민자본이다. 파형동기 방패(`08`)는 제외.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 03_고구려_장육각형방패_민자_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

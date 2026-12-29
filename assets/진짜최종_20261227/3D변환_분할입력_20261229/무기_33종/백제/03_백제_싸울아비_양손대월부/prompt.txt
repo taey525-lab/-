@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 백제 03 · 싸울아비 양손 대월부 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Baekje two-handed crescent poleaxe (Ssaurabi daewolbu): broad blackened-steel crescent axe blade with a hammered bevel and a rounded back hammer poll; aged bronze-gold riveted socket with a long yellow-lacquered langet plate and bronze rivets; straight solid oak shaft, its lower part wrapped in deep crimson leather cord in an X-pattern, finished with an aged-bronze butt cap; single poleaxe upright. solid thickness, single complete weapon only, straight solid shaft (extend length in Blender), flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, double-bit axe, double-bitted head, back spike, bent shaft, curved shaft, broken shaft, detached head, multiple heads, sword
+=== 여기까지 ===
+
+■ 입력 권장 파일: 03_백제_싸울아비_양손대월부_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 양손 대월부 (대도끼)
+적용      : 싸울아비 결사 (4T 백제 선봉 → 5T 부월병 → 6T 사비 결사대 → 7T 싸울아비)
+소스 파일 : downloads/weapons-reboot-20261229/baekje/03_백제_싸울아비_양손대월부_pickle.png (PNG · 6a396aca879f58d6…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 778,830 bytes · SHA-256 6a396aca879f58d690d2f9745d7f6b432477651bab8278416d9e3f35ed06cd3b
+
+■ 3D 변환 메모
+   - **직선 자루 — 블렌더에서 자루를 살짝 더 길게 연장해 양손 체급을 살린다.** 두부·소켓·그립은 분리.
+   - 길이 기준: 양손 대월부 150~170cm 시각 비율(3D용으로 굵게).
+
+■ 비고
+   - 흑강 초승달 넓은 도끼날 + 둥근 뒷등 망치 · 청동 리벳 깃(황칠 판) · 긴 참나무 자루 + 진홍 X매듭 그립 + 청동 꽁무니.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 03_백제_싸울아비_양손대월부_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

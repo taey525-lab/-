@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 신라 06 · 방패 (일자상단·뾰족 하단) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Silla wooden plank shield with a flat top, straight sides and a pointed lower end: deep navy blue matte painted vertical wooden planks, silver-iron rim border with round rivets and riveted corner plates at the top corners and the bottom point, one horizontal silver-iron band across the middle with rivets, a mirrored pair of silver-iron spiral (swirl) ornaments embossed on the upper center; no boss. solid thickness, solid flat-backed wooden plank shield with metal rim, no boss, ready for handle/grip attachment in Blender, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, boss, lotus, dragon, bird ornament, painted pattern, arm strap, hand grip, human arm, round shield, domed or curved shield, leather cover on front
+=== 여기까지 ===
+
+■ 입력 권장 파일: 06_신라_방패_일자상단_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 일자 상단·뾰족 하단 목제 방패
+적용      : 신라 방패 보병 라인 (3T 방패창병 → 6T 서당 방패병)
+소스 파일 : downloads/weapons-reboot-20261229/silla/06_신라_방패_일자상단_pickle.png (PNG · 2cf5f20b84fb52c0…)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 851,872 bytes · SHA-256 2cf5f20b84fb52c0e3d85acbc42c68c143d209cdfaeef30eecd18eb8f31a25af
+
+■ 3D 변환 메모
+   - 뒷면 손잡이·팔걸이·끈은 이미지에 없다 → Blender에서 부착. 나무 판 + 은철 테두리·가로 띠를 분리하거나 한 메시로 둔다.
+   - 방패 길이 기준: 상위 약 100cm (삼국-에셋-고증-레퍼런스 §2-4). 월성 해자 출토 세로 긴 목제 방패 계열.
+
+■ 비고
+   - 남색 원톤(붉은 선 제거 · 좌우 폭 확대) · 은철 리벳 테두리 · 은철 소용돌이(쌍) 장식 · 보스 없음.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 06_신라_방패_일자상단_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 고구려 02 · 조의대검 (외날 양손 대도) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Goguryeo two-handed great sword (Joui-daegum) shown upright beside its scabbard: long heavy broad blade, Korean Three Kingdoms straight single-edged blade with flush narrow collar sleeve (byeongyeon-geumgu), NO Japanese disc tsuba guard, thick straight spine, wide bevel, deep central fuller groove and an angled chisel point; long two-handed grip in dark burgundy cord X-wrap over dark leather, with an iron rivet and a riveted iron ring band at the center of the grip; plain narrow iron ring pommel with a short burgundy lanyard knot and tassel; black lacquered wooden scabbard with a riveted iron throat, two riveted iron bands carrying iron rings and a burgundy suspension cord, and a dark iron chape with a scalloped edge; blade on the left, scabbard on the right, both vertical. solid thickness, single complete weapon set only, true straight blade and straight scabbard geometry as pictured, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, oval disc guard, round guard, Japanese disc tsuba, round disc guard, crossguard, curved katana blade, wakizashi, serrated edge, second blade, loose hilt
+=== 여기까지 ===
+
+■ 입력 권장 파일: 02_고구려_조의대검_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 양손 외날 대도 + 칼집
+적용      : 양손 충격병용 대검(조의대검)
+소스 파일 : downloads/weapons-reboot-20261229/goguryeo/02_고구려_조의대검_고증샤프_v4_pickle.png (PNG · d522dfa6bd8b872d…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 701,893 bytes · SHA-256 d522dfa6bd8b872dc816d151c27e418a024c14ab3de904ac104bacef60199a85
+
+■ 3D 변환 메모
+   - 양손 대도 체급 유지 — 길이 연장은 불필요. 칼날·칼집이 얇아졌으므로 Meshy에서 뭉개지지 않게 두께 보강 또는 Blender 판 두께 보정.
+   - 환두 고리는 별도 메시·흑철 재질로 떼고, 칼집은 별도 오브젝트로 분리.
+
+■ 비고
+   - 원반 코등이 제거 → 일체형 칼목·슬림·샤프(v4 고증샤프). 저장소 `무기_리뉴얼_20261229/고구려/02_고구려_조의대검_외날양손_v3_pickle.png`는 파일명에 `v3`가 남아 있지만 내용이 이 v4 원본이다.
+   - 01 삼족오 환두대도와 체급이 확연히 다르다. v1(01과 차이 없음)·v2(양날·서양식 크로스가드 실수)는 폐기.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 02_고구려_조의대검_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 고구려 01c · 일반병종 무장식 직도 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Goguryeo common soldier's unadorned one-handed straight single-edged sword shown upright beside its scabbard: Korean Three Kingdoms straight single-edged blade with flush narrow collar sleeve (byeongyeon-geumgu), NO Japanese disc tsuba guard, dark charcoal blued steel, straight spine with a clean diagonal chisel tip, subtle central fuller; NO ring pommel and NO ornament, finished with a plain flat dark iron pommel cap; one-handed grip wrapped in dark burgundy cord in a tight X-pattern; black lacquered wooden scabbard with a riveted dark iron throat band, two iron bands carrying small suspension rings, a thin burgundy cord tie and a dark iron chape; blade on the left, scabbard on the right, both vertical. solid thickness, single complete weapon set only, true straight blade and straight scabbard geometry as pictured, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, ring pommel, ring at pommel, ornament, decoration, Japanese disc tsuba, round disc guard, crossguard, curved katana blade, wakizashi, serrated edge, second blade, loose hilt
+=== 여기까지 ===
+
+■ 입력 권장 파일: 01c_고구려_일반병종_무장식직도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 한손 외날 직도 + 칼집 (목병대도형 · 무장식)
+적용      : 일반 병종 한손 직도 (3T 환도보병 이하 일반 근접 병종)
+소스 파일 : downloads/weapons-reboot-20261229/goguryeo/01c_고구려_일반병종_무장식직도_고증_pickle.png (PNG · 77e211cc5285d031…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 741,409 bytes · SHA-256 77e211cc5285d03100503c587c82f215fa607fe567f1266f26aca7884b2901d4
+
+■ 3D 변환 메모
+   - 01 삼족오 환두대도와 같은 베이스(칼날·그립·칼집 동일) — 환두 고리만 없는 `목병대도` 고증 그대로다. 환두·장식을 텍스처 단계에서 빼고 한 번만 만들어 재질만 바꿔 쓸 수도 있다.
+   - 칼집은 별도 오브젝트로 분리. 칼날이 얇으므로 Blender에서 두께 보정.
+
+■ 비고
+   - `O` 고리 없음 · 일체형 흑철 쇠마개 칼목 · 슬림. 구버전 `01b` 민환두대도(고리만 남은 판)는 채택하지 않아 제외.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 01c_고구려_일반병종_무장식직도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

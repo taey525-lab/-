@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 신라 03 · 국선 외날 양손 대도 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Silla Gukseon two-handed single-edged great sword shown alone without scabbard: long heavy Korean Three Kingdoms straight single-edged blade with flush narrow collar sleeve (byeongyeon-geumgu), NO Japanese disc tsuba guard, thick straight spine, wide bevel, shallow central fuller and an angled chisel tip; long two-handed grip in deep navy blue cord X-wrap over dark leather, a riveted silver-iron ring band at the center of the grip, silver-iron collar at the top of the grip, and a plain simple silver-iron ring pommel; single sword vertical. solid thickness, single complete sword only, true straight blade geometry as pictured, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, Japanese disc tsuba, round disc guard, crossguard, curved katana blade, wakizashi, serrated edge, scabbard, loose hilt
+=== 여기까지 ===
+
+■ 입력 권장 파일: 03_신라_국선_외날양손대도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 양손 외날 대도 (칼집 없음)
+적용      : 화랑·국선 양손 대도 (서브/보류 — 7T 기마 국선은 한손검+활+창 기본)
+소스 파일 : downloads/weapons-reboot-20261229/silla/03_신라_국선_외날양손대도_고증샤프_pickle.png (PNG · a238030c257e118f…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 711,432 bytes · SHA-256 a238030c257e118f895b0c1b5c8672592be9879fe79ec7140bc45e76c38a20fe
+
+■ 3D 변환 메모
+   - 양손 대도 체급 유지 — 길이 연장 불필요. 칼날이 얇아졌으므로 두께 보정.
+   - 환두 고리는 별도 메시·은철 재질. 칼집은 이 세트에 없다(필요하면 별도 제작).
+
+■ 비고
+   - 원반 코등이 제거 → 일체형 칼목. 두툼하던 칼날·칼집 슬림·샤프. **이 세트에 칼집 없음.**
+   - 7T 기마 국선은 말 위 궁기병이라 한손검+활+창이 기본 — 이 양손 대도는 서브/보류.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 03_신라_국선_외날양손대도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

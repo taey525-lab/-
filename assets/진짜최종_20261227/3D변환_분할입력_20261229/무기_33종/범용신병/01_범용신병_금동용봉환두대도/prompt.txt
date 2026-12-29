@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 범용신병 01 · 금동 용봉 환두대도 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Generic Sinbyeong gilt-bronze dragon-phoenix ring-pommel straight single-edged sword shown upright beside its scabbard: Korean Three Kingdoms straight single-edged blade with flush narrow collar sleeve (byeongyeon-geumgu), NO Japanese disc tsuba guard, slim satin gray steel blade with a clean diagonal chisel tip; small round aged gilt-bronze ring pommel with an openwork dragon-phoenix (yongbong) motif inside; gilt-bronze collar band with beaded border and one-handed grip in deep dark red cord X-wrap; dark red-brown lacquered wooden scabbard with a gilt-bronze throat band, two gilt-bronze openwork bands carrying small suspension rings, and a gilt-bronze chape; blade on the left, scabbard on the right, both vertical. solid thickness, single complete weapon set only, true straight blade and straight scabbard geometry as pictured, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, Japanese disc tsuba, round disc guard, crossguard, curved katana blade, wakizashi, serrated edge, second blade, loose hilt
+=== 여기까지 ===
+
+■ 입력 권장 파일: 01_범용신병_금동용봉환두대도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 범용 【신병】 한손검 (금동 용봉 환두대도)
+적용      : 범용 【신병】 한손검 2종 중 1 — 귀족·무장 기마용
+소스 파일 : downloads/weapons-reboot-20261229/sinbyeong-generic/01d_범용신병_금동용봉환두대도_고증샤프_pickle.png (PNG · a4e2919f04a1357e…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 829,767 bytes · SHA-256 a4e2919f04a1357ec319be5db8b0fad0b81f3d072b39484e3d9765ae8d4bd424
+
+■ 3D 변환 메모
+   - 환두가 작아졌으므로 환두 문양(용봉)은 텍스처로 굽고 메시는 단순 고리로 두면 크레딧을 아낄 수 있다.
+   - 원반 코등이 제거 → 일체형 칼목·칼날·손잡이·칼집까지 슬림. 칼집은 별도 오브젝트로 분리.
+
+■ 비고
+   - 외날 직도 · 환두 70%에서 더 축소해 아담 · 고색 금동 용봉 환두 · 원반 코등이 제거 → 일체형 칼목 · 로컬 `01d … 고증샤프`.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 01_범용신병_금동용봉환두대도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

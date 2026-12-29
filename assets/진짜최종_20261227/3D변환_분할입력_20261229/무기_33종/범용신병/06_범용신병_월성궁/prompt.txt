@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 범용신병 06 · 월성궁 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Generic Sinbyeong Wolseong bow, Silla-type composite bow: short recurve composite bow with dark brown wood and horn limbs, silver-iron rigid ear tips engraved with small spiral swirls, deep navy blue cord grip wrap with silver-iron collar rings, golden-tan twisted bowstring; single bow upright, string on the right. solid thickness, single complete bow only, true reflexed bow limb shape as pictured, taut bowstring, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, arrow, archer, quiver, slack string, broken limb, second bowstring, firearm, crossbow
+=== 여기까지 ===
+
+■ 입력 권장 파일: 06_범용신병_월성궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 범용 【신병】 활 (신라 월성 대궁 · 기마용)
+적용      : 범용 【신병】 활 2종 중 2 — 신라 월성 대궁 (기마용)
+소스 파일 : downloads/weapons-reboot-20261229/sinbyeong-generic/06_범용신병_월성궁_pickle.png (PNG · 044da35c7d50fed2…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 687,825 bytes · SHA-256 044da35c7d50fed2baa00277ea54b90b03048323761e795c49516dc7ba7bcaaa
+
+■ 3D 변환 메모
+   - 1차 확정본 그대로. 활대·고자·그립·시위 분리. 고자 소용돌이 각인은 텍스처로 굽는다.
+   - 길이 기준: 기마 단궁 80~125cm — 게임 권장 110~125cm.
+
+■ 비고
+   - 월성궁(신라계 각궁) · 기마용.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 06_범용신병_월성궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

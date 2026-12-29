@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 범용신병 03 · 고구려 대삭 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Generic Sinbyeong Goguryeo great lance (daesak): long narrow dark forged-iron spearhead with a faceted central ridge and sharp point, aged-bronze socket band, dark iron riveted socket collar, a deep burgundy swallow-tail pennant tied below the socket, long straight dark wood shaft fitted with dark iron reinforcing bands at intervals, dark iron socketed butt cap; single lance upright. solid thickness, single complete weapon only, straight solid shaft (extend length in Blender), flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, extra flag, archer, second lance, bent shaft, curved shaft, broken shaft, detached head, multiple heads, sword
+=== 여기까지 ===
+
+■ 입력 권장 파일: 03_범용신병_고구려대삭_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 범용 【신병】 창 (고구려 철기 대삭)
+적용      : 범용 【신병】 창 2종 중 1 — 고구려 철기 대삭 (기마용)
+소스 파일 : downloads/weapons-reboot-20261229/sinbyeong-generic/03b_범용신병_고구려대삭_샤프_pickle.png (PNG · 8233b9e47e7e65fd…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 646,781 bytes · SHA-256 8233b9e47e7e65fd78b8da752da1747cc2b80c286ff42137e0c41952b0344bd0
+
+■ 3D 변환 메모
+   - **직선 자루 — 블렌더에서 자루만 길이 기준에 맞게 늘인다. 창날·깃발·꽁무니는 그대로.**
+   - 길이 기준: **대삭 3.5~5m · 양 끝 고달 · 깃발** (삼국-에셋-고증-레퍼런스 §2-3). 깃발은 별도 얇은 판/천 메시로 분리.
+   - 창날·목깃·깃발·자루·꽁무니 분리.
+
+■ 비고
+   - 고구려 대삭(기병 대창) · 창날·목깃·자루 얇고 날카롭게 샤프화 · 흑철·버건디(로컬 `03b`).
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 03_범용신병_고구려대삭_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

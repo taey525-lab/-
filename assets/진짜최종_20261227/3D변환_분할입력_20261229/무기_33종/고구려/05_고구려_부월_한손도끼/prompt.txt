@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 고구려 05 · 부월 (한손 도끼) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Goguryeo one-handed crescent-bladed war axe (Buyeol): dark forged iron axe head with a broad crescent cutting edge, hammered steel bevel, asymmetrical bearded lower horn and a flat-poll back, iron socket with a riveted langet plate; straight dark ash wood shaft with a long burgundy leather cord X-wrap grip and a dark iron butt cap; single axe upright. solid thickness, single complete axe only, true straight shaft geometry as pictured, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, double-bit axe, double-bitted head, western fantasy axe, back spike, curved shaft, broken shaft, sword
+=== 여기까지 ===
+
+■ 입력 권장 파일: 05_고구려_부월_한손도끼_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 한손 군용 도끼 (부월)
+적용      : 부월수 (4T 부월수 → 5T 선봉 부월수 → 6T 정예 부월수)
+소스 파일 : downloads/weapons-reboot-20261229/goguryeo/05_고구려_부월_한손도끼_리뉴얼_pickle.png (PNG · 1768d585e421741d…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 716,163 bytes · SHA-256 1768d585e421741d8970aba1112bbbfb3fd95a4a63eb29a103326554ccfeeb84
+
+■ 3D 변환 메모
+   - 자루·두부·그립을 분리. 두부는 흑철 재질 한 덩어리로 잡는다.
+   - 길이 기준: 65~75cm 비율(한손 도끼).
+
+■ 비고
+   - 흑철 초승달 부월 두부 · 철제 볼트 고정 · 어두운 물푸레 자루 + 버건디 그립 + 흑철 꽁무니. 서양식 가시 0.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 05_고구려_부월_한손도끼_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

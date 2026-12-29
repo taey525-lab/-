@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 특수신병 01 · 고구려 주몽 맥궁 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Jumong's legendary Maekgung, special Sinbyeong bow of Goguryeo: short recurve composite horn bow with glossy dark brown-black lacquered horn limbs, aged-bronze ear caps at both tips embossed with a three-legged crow motif, pale bone-colored tip collars, deep burgundy silk grip with embossed bronze collar rings, taut dark twisted sinew bowstring; single bow upright, string on the right. solid thickness, single complete bow only, true reflexed bow limb shape as pictured, taut bowstring, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, arrow, archer, quiver, slack string, broken limb, second bowstring, firearm, crossbow
+=== 여기까지 ===
+
+■ 입력 권장 파일: 01_신병_고구려_주몽맥궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 특수 【신병】 활 (전설 아티팩트)
+적용      : 고구려 특수 【신병】 활 — 전설 명장 밀우 시험 통과 보상 (67명 로스터 미배정 · 전용 커스텀 3D 에셋)
+소스 파일 : downloads/weapons-reboot-20261229/sinbyeong/01_신병_고구려_주몽맥궁_pickle.png (PNG · 44cfa312c0420122…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 710,548 bytes · SHA-256 44cfa312c0420122875ebc35ee633d98718138fd65906069dc7245c2a2f3a04b
+
+■ 3D 변환 메모
+   - 일반 `04 고구려 백전 맥궁(유목 각궁)`과 같은 파이프라인. 활대·고자 캡·그립·시위를 분리해 잡고, 활고자 양 끝의 삼족오 캡은 별도 메시·묵은 청동 재질로 둔다.
+   - 길이 기준: 기마 단궁 80~125cm — 게임 권장 110~125cm.
+
+■ 비고
+   - 동명성왕의 백발백중 전설 맥궁. 일반 `04 백전 맥궁`보다 한 체급 위 품격 — 흑철·각재 적층 활대 · 묵은 청동 삼족오 세공 캡 · 버건디 실크 그립(흑철 칼라 링).
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 01_신병_고구려_주몽맥궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

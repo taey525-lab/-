@@ -1,0 +1,38 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 범용신병 07 · 백제 방패 (B안 중앙 단순 링) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Generic Sinbyeong Baekje shield, Plan B simple ring: tall rectangular wooden plank shield of deep crimson painted vertical planks with weathered wood grain, aged brass-yellow lacquered riveted rim frame and two horizontal brass bands, a dark iron domed boss mounted on a riveted iron ring washer, one aged-bronze ring encircling the boss, plain face with NO lotus, NO openwork and NO other ornament. solid thickness, solid flat-backed wooden plank shield with metal rim/boss, ready for handle/grip attachment in Blender, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, lotus motif, painted flower, openwork cutouts, extra ring, emblem, arm strap, hand grip, human arm, round shield, domed or curved shield, leather cover on front
+=== 여기까지 ===
+
+■ 입력 권장 파일: 07_범용신병_백제방패_단순링_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 범용 【신병】 방패 (백제 황칠 방패 · B안)
+적용      : 범용 【신병】 방패 — 백제 황칠 방패 (B안 중앙 단순 링). 삼한 방패는 고구려 `03` 장육각형 방패 재활용
+소스 파일 : downloads/weapons-reboot-20261229/sinbyeong-generic/07d_범용신병_백제방패_단순링_pickle.png (PNG · b31dd4b13f5582a8…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 1,124,812 bytes · SHA-256 b31dd4b13f5582a86f534cfda9595d170cc279fa90650781e01aeec58d2d1b59
+
+■ 3D 변환 메모
+   - 뒷면 손잡이·팔걸이·끈은 이미지에 없다 → Blender에서 부착. 보스·링은 텍스처로 구워도 된다.
+   - B안으로 투각·연꽃 소품이 없어져 3D 변환·텍스처가 쉬워졌다.
+   - **삼한 방패는 이 파일이 아니라 `고구려/03_고구려_장육각형방패_민자`(민자 `03b`)와 같은 모델을 공유**한다(별도 제작 안 함).
+
+■ 비고
+   - **B안(중앙 단순 링)** — 진홍 판·황칠 리벳 테두리·가로 띠·철제 돔 보스 유지 · 투각·모서리 연꽃 장식 제거, 보스 둘레에 단정한 청동 링 하나만(로컬 `07d`).
+   - 19:16 사용자 B안 확정 → 기존 `07` 파일명 그대로 덮어쓰기 교체(저장소 `무기_리뉴얼_20261229/범용신병_7종/07_범용신병_백제방패_pickle.png`과 같은 내용).
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 07_범용신병_백제방패_단순링_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

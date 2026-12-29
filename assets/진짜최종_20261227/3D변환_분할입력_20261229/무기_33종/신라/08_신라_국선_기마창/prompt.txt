@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 신라 08 · 국선 기마창 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Silla Gukseon cavalry spear: silver leaf-shaped iron spearhead with a raised central ridge and sharp point, silver-iron riveted socket collar, a muted deep navy blue swallow-tail pennant with a light gray-silver border tied under the collar with a navy cord wrap, straight solid ash wood shaft, silver-iron pointed butt cap; single spear upright. solid thickness, single complete weapon only, straight solid shaft (extend length in Blender), flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, detached pennant, tattered flag, second spear, bent shaft, curved shaft, broken shaft, detached head, multiple heads, sword
+=== 여기까지 ===
+
+■ 입력 권장 파일: 08_신라_국선_기마창_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 기마 창
+적용      : 7T 기마 국선 궁기병
+소스 파일 : downloads/weapons-reboot-20261229/silla/08_신라_국선_기마창_pickle.png (PNG · d9cc277495f0b4e1…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 657,142 bytes · SHA-256 d9cc277495f0b4e179445b8d596366c07faadfa6e40ae2c0884fc1bac60ab655
+
+■ 3D 변환 메모
+   - **직선 자루 — 블렌더에서 자루만 길이 기준에 맞게 늘인다. 창날·목깃·깃발·꽁무니는 그대로.**
+   - 길이 기준: 기마창 라인 3.5~5m (README §7). 깃발은 별도 얇은 판/천 메시로 분리 권장.
+
+■ 비고
+   - 은철 리프형 창날 + 은철 리벳 목깃 · 무광 남색 제비꼬리 깃발(은회색 테두리) · 남색 감개 · 물푸레 자루 · 은철 꼬리.
+   - 백제 `04` 깃발 창과 라이벌 대칭.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 08_신라_국선_기마창_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

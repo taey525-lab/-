@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 백제 07 · 장궁 화살통 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Baekje cylindrical arrow quiver with arrows: red-brown leather-wrapped wooden cylinder bound with dark leather cord, stitched dark leather top rim, yellow-lacquered rim band, yellow-lacquered base cap, two aged-bronze riveted bands with D-rings, a braided deep crimson leather carrying strap with a bronze buckle, and about ten arrows with dark brown feather fletching and pale brass nocks standing inside; hollow open-top cylinder; arrows as separate simple arrow meshes. solid thickness, single complete quiver only, open hollow wooden cylinder with separate simple arrows, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, bow, human, hand, closed lid, fallen arrows, loose feathers
+=== 여기까지 ===
+
+■ 입력 권장 파일: 07_백제_장궁_화살통_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 원통형 화살통 + 화살
+적용      : 백제 보병 장궁수
+소스 파일 : downloads/weapons-reboot-20261229/baekje/07_백제_장궁_화살통_리뉴얼_pickle.png (PNG · 041d98a57b69a0c6…)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 756,774 bytes · SHA-256 041d98a57b69a0c69ea8d671db933f8190de42dfa1499377a0d49e68bd1f5393
+
+■ 3D 변환 메모
+   - 화살은 별도 메시로 분리(한 자루를 만들어 복제). 화살통은 개방형 원통 셸로 두고 안쪽은 비어 있게.
+   - 멜빵 고리·D링·허리띠는 별도 파츠로 떼는 편이 좋다.
+
+■ 비고
+   - 붉은 갈색 가죽 감싼 목제 통 + 황칠 아래 뚜껑 · 청동 리벳 멜빵 고리·D링 · 진홍 허리띠 · 어두운 깃 화살 여러 자루.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 07_백제_장궁_화살통_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

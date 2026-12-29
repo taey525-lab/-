@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 고구려 04 · 백전 맥궁 (유목 각궁) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Goguryeo short recurve nomadic composite horn bow (Baekjeon maekgung): compact strongly reflexed limbs of dark charcoal horn and lacquered wood with a lighter wood core edge, beige bone-colored rigid ear tips (goja) at both ends, burgundy cord binding at the limb joints near each ear, dark leather grip with burgundy cord wraps above and below, taut pale twisted sinew bowstring; single bow upright, string on the right. solid thickness, single complete bow only, true reflexed bow limb shape as pictured, taut bowstring, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, arrow, archer, quiver, slack string, broken limb, second bowstring, firearm, crossbow
+=== 여기까지 ===
+
+■ 입력 권장 파일: 04_고구려_백전맥궁_유목각궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 짧은 만곡 유목 각궁 (맥궁)
+적용      : 고구려 궁병·맥궁 라인 (3T 맥궁 수렵병 → 6T 맥궁 명사수 · 6T 맥궁 기병)
+소스 파일 : downloads/weapons-reboot-20261229/goguryeo/04_고구려_백전맥궁_유목각궁_리뉴얼_pickle.png (PNG · eb1e1070885b01a6…)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 527,129 bytes · SHA-256 eb1e1070885b01a6a7ddbfc1b0b56dc5fdb123be71d63e66dd05221b6c8eab1f
+
+■ 3D 변환 메모
+   - 활대·고자·그립·시위를 분리해 잡는다. 시위는 얇은 별도 메시 또는 텍스처로 둔다.
+   - 길이 기준: 기마 단궁 80~125cm — 게임 권장 110~125cm (삼국-에셋-고증-레퍼런스 §1-1).
+
+■ 비고
+   - 기존 긴 장궁풍에서 무용총 수렵도 계열 **짧은 유목 각궁**으로 전환.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 04_고구려_백전맥궁_유목각궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

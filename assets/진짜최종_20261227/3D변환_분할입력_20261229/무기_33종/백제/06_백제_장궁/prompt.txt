@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 백제 06 · 장궁 (보병 장궁) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Baekje long infantry composite bow: tall gentle reflexed bow with a person-height proportion of about 170-180 cm, yellow-lacquered wood and bamboo limbs with a darker wood core edge, aged-bronze tips at both ends, deep crimson leather grip with aged-bronze collar rings and sinew bindings above and below, pale twisted hemp bowstring; single bow upright, string on the right. solid thickness, single complete bow only, true reflexed bow limb shape as pictured, taut bowstring, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, arrow, archer, quiver, slack string, broken limb, second bowstring, firearm, crossbow
+=== 여기까지 ===
+
+■ 입력 권장 파일: 06_백제_장궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 보병 장궁 (큰 각궁)
+적용      : 백제 보병 장궁수 (3T~6T 원거리 라인 — 옛 쇠뇌수 라인에서 보병 장궁수로 변경 확정)
+소스 파일 : downloads/weapons-reboot-20261229/baekje/06_백제_장궁_리뉴얼_pickle.png (PNG · 059e7086406c0934…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 678,988 bytes · SHA-256 059e7086406c0934ff14bf3d4fbf0c72d93be9136be0129e9393172993e3da1e
+
+■ 3D 변환 메모
+   - 활대·팁·그립·시위 분리. 시위는 얇은 별도 메시 또는 텍스처.
+   - 길이 기준: 사람 키 170~180cm 비율의 세로로 긴 완만한 각궁 실루엣.
+
+■ 비고
+   - 황칠 목·대나무 림 · 청동 팁 노크 · 진홍 가죽 그립 · 힘줄 감개 · 삼베 시위.
+   - 설계 변경: 백제 원거리 병종이 `3T~6T 쇠뇌수` 라인 → **보병 장궁수**로 변경 확정(고구려 유목 각궁 / 백제 보병 장궁 / 신라 쇠뇌 3파전). 병종매핑 문서 갱신 필요.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 06_백제_장궁_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

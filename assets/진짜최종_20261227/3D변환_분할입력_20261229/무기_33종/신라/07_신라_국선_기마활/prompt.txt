@@ -1,0 +1,36 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 신라 07 · 국선 기마활 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Silla Gukseon short cavalry composite bow: short strongly reflexed limbs of dark brown horn and ash with a pale core edge, silver-iron rigid ear tips (goja) at both ends engraved with small spiral swirls, deep navy blue cord wrap grip with two silver-iron collar rings and thin dark red trim cords, pale twisted sinew bowstring; single bow upright, string on the right. solid thickness, single complete bow only, true reflexed bow limb shape as pictured, taut bowstring, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, arrow, archer, quiver, slack string, broken limb, second bowstring, firearm, crossbow
+=== 여기까지 ===
+
+■ 입력 권장 파일: 07_신라_국선_기마활_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 짧은 기마용 각궁
+적용      : 7T 기마 국선 궁기병
+소스 파일 : downloads/weapons-reboot-20261229/silla/07_신라_국선_기마활_pickle.png (PNG · e854766631b2954c…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 698,065 bytes · SHA-256 e854766631b2954c4e12b6d3e1d1609e012205d64e8583963302a42130f4a05a
+
+■ 3D 변환 메모
+   - 활대·고자·그립·시위 분리. 고자 양 끝 소용돌이 각인은 텍스처로 굽는다.
+   - 길이 기준: 기마 단궁 80~125cm — 게임 권장 110~125cm. 보병 장궁보다 확실히 짧게.
+
+■ 비고
+   - 흑색 horn/ash 림 + 은철 보강 고자 양 끝 소용돌이 각인 · 남색 가죽 그립 + 은철 칼라 링 · 강한 반곡.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 07_신라_국선_기마활_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

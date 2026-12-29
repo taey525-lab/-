@@ -1,0 +1,40 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 특수신병 02 · 백제 칠지도 (B안 최종) (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Baekje Chiljido (Seven-Branched Sword), special Sinbyeong one-handed sword, final Plan B: seven-branched straight blade with subtle gold-inlaid inscription and bronze wing guard; Korean Three Kingdoms straight double-edged dark iron blade with a sharp lanceolate main tip and six slender curved branches, three growing upward and outward on each side of the blade, all branch tips ending within the horizontal width of the guard; subtle aged-gold inlaid inscription running down the center of the blade reading 泰和四年五月十六日丙午正陽造百煉鐵七支刀, no other characters; aged-bronze wing-shaped guard sweeping upward from the blade root and wrapping its base; deep crimson cord X-wrapped one-handed grip; aged-bronze pommel cap; no scabbard; single sword upright. solid thickness, single complete sword only, true straight blade geometry as pictured, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, watermark, caption, label, printed letters, random hanja, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, scabbard, Japanese disc tsuba, round disc guard, crossguard, curved blade, extra branches, missing branch, random symbols, English letters, numbers, curved katana blade, wakizashi, serrated edge, loose hilt
+=== 여기까지 ===
+
+■ 입력 권장 파일: 02_신병_백제_칠지도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 특수 【신병】 한손검 (칠지도 · B안 청동 날개 가드)
+적용      : 백제 특수 【신병】 한손검 — 전설 명장 계백 시험 통과 보상 (67명 로스터 미배정 · 전용 커스텀 3D 에셋)
+소스 파일 : downloads/weapons-reboot-20261229/sinbyeong/02f_B_칠지도_청동날개가드_pickle.png (PNG · ed77cb57d8d019b1…)
+출력 규격 : 864×1152 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 797,073 bytes · SHA-256 ed77cb57d8d019b1c1fd3c79a0c79b881d0f18b86b5b8b693e6532d54e76a99f
+
+■ 3D 변환 메모
+   - 칼날 + 가지 6개가 한 메시다. 가지가 얇으므로 Meshy 변환에서 뭉개지지 않게 두께를 조금 보강하거나 Blender에서 얇은 판 두께로 보정한다.
+   - **명문(`泰和四年五月十六日丙午正陽造百煉鐵七支刀`)은 텍스처(고색 금상감)로만 굽고 메시에 새기지 않는다.**
+   - 청동 날개 가드와 쇠마개는 대칭 문양이므로 같은 재질로 묶는다. 이 세트에 **칼집은 없다**(필요하면 별도 제작).
+   - 이 프롬프트의 네거티브에서는 공용 `text`를 빼고 `caption/label/random hanja`만 썼다(금상감 명문을 지우지 않도록).
+
+■ 비고
+   - **FINAL = `02f_B` B안.** 검신 중앙에 실제 명문을 고색 금상감 세필로 · 칼뿌리를 감싸며 위로 스윕한 **청동 날개 가드**(아래 청동 쇠마개와 문양·각도 대칭) · 진홍 X매듭 한손 그립. 칼집 없음.
+   - 구버전 `02`·`02b`·`02c`·`02d`·`02e`·`02f_A`는 로컬에만 있고 업로드하지 않았다.
+   - 실물 치수: 전체 74.9cm · 날 65~66.5cm · 가지 각 10cm · 폭 2.5cm · 두께 0.3cm (삼국-에셋-고증-레퍼런스 §1-2).
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 02_신병_백제_칠지도_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0

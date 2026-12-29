@@ -1,0 +1,37 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 특수신병 03 · 신라 천균노 (삼국 무기 33종 · 20261229)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 1장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+※ 무기는 1장 = 1장비라 4면 분할이 필요 없다. 이 폴더의 PNG 1장만 올리면 된다.
+
+=== 복사해서 붙여넣기 (메인) ===
+Silla Cheongyunno, legendary heavy crossbow and special Sinbyeong, shown in a three-quarter top view: heavy dark wood stock, an elaborate silver-iron trigger mechanism housing engraved with cloud-scroll and spiral patterns and a curved trigger lever, silver-iron reinforced riveted brackets and plates on the stock, engraved silver-iron inlay plates on the laminated recurve bow limbs, thick pale rope bindings, taut thick twisted bowstring, a large silver-iron foot stirrup at the front, deep navy blue thick leather grip wrap with thin crimson cord trim and a crimson cord loop, iron-bronze butt plate, no bolt loaded; single crossbow. solid thickness, single complete crossbow only, 3D wooden stock + silver-iron trigger mechanism + bow limbs + foot stirrup, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, hands, skin, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, duplicate object, stand, pedestal, floor shadow, multiple copies, cropped object, bolt, arrow, scope, modern rifle, human hand, broken limb, second string, sling, wooden disc
+=== 여기까지 ===
+
+■ 입력 권장 파일: 03_신병_신라_천균노_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+분류      : 특수 【신병】 쇠뇌 (천균노)
+적용      : 신라 특수 【신병】 쇠뇌 — 전설 명장 사다함 시험 통과 보상 (67명 로스터 미배정 · 전용 커스텀 3D 에셋)
+소스 파일 : downloads/weapons-reboot-20261229/sinbyeong/03_신병_신라_천균노_pickle.png (PNG · 8a7173c30e142886…)
+출력 규격 : 1152×864 PNG · 배경 #E9E9E9 단색 · 세로/가로 1장 그대로 · 993,863 bytes · SHA-256 8a7173c30e142886888b232a59dba1c36a99b0165ab75e254102f8ff7e27176c
+
+■ 3D 변환 메모
+   - 3/4 위쪽 시점이라 노틀·활대·방아쇠 함·등자 고리가 한 장에 다 보인다. **활대는 단단한 합성 소재로 따로 잡는 걸 권장.**
+   - 일반 `05 천보노당 쇠뇌`와는 **별개 전용 모델**(더 두껍고 웅장한 체급)이므로 일반 쇠뇌와 메시를 공유하지 않는다.
+   - 치수 참고: T자형 목비 50~68cm + 앞쪽 직각 탄성 활(~69cm) (삼국-에셋-고증-레퍼런스 §1-3).
+
+■ 비고
+   - 사거리 천 보를 날아갔다는 전설의 대노. 일반 `05 천보노당 쇠뇌`보다 확실히 두껍고 웅장한 명품 사양 — 은철 소용돌이 노틀 · 은철 소용돌이 부조 조준구 · 활대 보강 철판 · 남색 가죽 그립에 진홍 포인트 매듭.
+
+※ 공용 키워드(조명·구조·품질), 공용 네거티브, Tripo 단일 이미지 설정, 블렌더 실제 길이 스케일은
+   루트 `README_무기_33종_3D변환_가이드_20261229_pickle.md` §3~§5 참고.
+
+
+■ 입력 권장 파일: 03_신병_신라_천균노_pickle.png (1장 · 분할 불필요)
+■ 폴리곤 권장: 원본 15K~30K(Quad 권장) → 블렌더 LOD0
