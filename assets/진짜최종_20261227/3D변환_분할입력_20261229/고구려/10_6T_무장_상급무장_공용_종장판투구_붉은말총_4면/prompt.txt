@@ -1,0 +1,53 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 고구려 10 · 6T 무장·상급무장 공용 종장판투구 (붉은 말총) (원본 7028)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+
+=== 복사해서 붙여넣기 (메인) ===
+Goguryeo iron helmet with red horsehair plume: a tall rounded helmet of vertical riveted iron bands with an arched riveted brow band, riveted cheek guards and a neck guard, topped by a cylindrical plume socket holding a long trailing dark crimson-red horsehair plume; empty dark interior. solid thickness, hollow armor shell only, empty interior, no human body, no mannequin, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, skin, face, head, hands, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, thin paper shell, open back holes, stand, pedestal
+=== 여기까지 ===
+
+■ 입력 권장 파일: 01_front.png + 04_back.png (2장)
+■ 폴리곤 권장: 원본 30K~50K(Quad 권장) → 블렌더 LOD0
+   (※ 4장 입력을 꼭 요구하는 도구라면 메인 블록 끝에 덧붙임: views 2 and 3 are 20-degree three-quarter diagonal views, not side views)
+
+==============================================================================
+부위      : 머리 (투구)
+적용      : 6T 정예 장삭수·정예 부월수·중장 개마병 · 귀족 상급무장 (군주 투구 베이스)
+소스 시트 : assets/진짜최종_20261227/고구려/메시용_4면_턴어라운드/10_6T_무장_상급무장_공용_종장판투구_붉은말총_4면.jpg (2048×1152)
+분할 뷰   : 01_front.png(정면) · 02_left34.png(좌측 3/4) · 03_right34.png(우측 3/4) · 04_back.png(뒷모습)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 · 4컷 동일 스케일(최대 치수 800px, 여백 11.0%) · 중앙 정렬
+
+■ 권장 입력: 2장 입력 — 01_front.png(정면) + 04_back.png(뒷모습)
+   좌·우 3/4뷰(02_left34 · 03_right34)는 90° 측면이 아닌 약 20° 대각선 뷰다.
+   4장(정면·우·뒤·좌)으로 넣으면 3/4뷰를 90° 측면으로 오인해 형태가 비틀리거나 얇게 나올 수 있다.
+   → 4장을 꼭 넣어야 하는 도구라면 01_front·04_back만 넣거나(대부분 1~4장 선택 가능),
+     프롬프트 끝에 "views 2 and 3 are 20-degree three-quarter diagonal views, not side views" 문장을 덧붙인다.
+
+■ 메인 프롬프트 — 위 === 복사해서 붙여넣기 (메인) === 블록과 동일 (중복 생략)
+
+■ 네거티브 프롬프트 — 위 === 복사해서 붙여넣기 (네거티브) === 블록과 동일 (중복 생략)
+
+■ 추천 옵션 (2026-12 기준 일반 UI 기준 · 버전에 따라 명칭이 다를 수 있으니 업로드 화면에서 확인)
+   · 입력 이미지: 2장 · 배경은 #E9E9E9 단색 그대로 올린다(투명 PNG로 따로 누끼 칠 필요 없음)
+   · Symmetry: ON (좌우 대칭). 비대칭 매듭·디테일이 뭉개지면 OFF로 1회 재시도
+   · Meshy   : Image to 3D → Multi-image (2장) · 최신 모델 · Topology Triangle · Polycount 8k~15k · PBR ON
+   · Tripo   : Image to 3D → Multi-view (2장) · 최신 모델 · Quad Remesh ON · Symmetry ON · Texture HD
+   · Rodin   : Multi-Image (2장) · Quality High · Quad Mesh ON · Symmetry ON
+   · Hunyuan3D: mv (2장) · steps 30~50 · guidance 5.0~5.5 · texture 1024
+   · 공통 후처리: Blender에서 리메시·A-포즈(60°) 팔 벌림 조정·불필요 파츠 제거 → 표준 6단계(제작방침 20261227)
+
+■ 비고
+   - 군주 전용 투구의 베이스: 별도 시트가 없으므로 이 7028에서 붉은 말총을 제거하고 날개/관식 파츠를 얹어 Blender로 군주 투구를 제작한다(고구려 README §3).
+
+※ 공통 키워드(조명·구조·품질)와 공통 네거티브는 산출물 루트의 마스터 가이드
+   downloads/samguk-3d-split-20261229/PROMPTS_삼국_71장_3D변환_가이드_20261229_pickle.md §2 참고.
+
+
+------------------------------------------------------------------------------
+■ 입력 권장 파일: 01_front.png + 04_back.png (2장)
+■ 폴리곤 권장: 원본 30K~50K(Quad 권장) → 블렌더 LOD0

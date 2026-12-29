@@ -1,0 +1,52 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 공용 프롬프트 모음 (2026-12-29 · pickle)
+==============================================================================
+사용법: 각 장비 폴더의 prompt.txt 맨 위 === 복사해서 붙여넣기 (메인) === 블록에
+아래 공용 문구가 이미 장비별 프롬프트와 합쳐져 들어가 있다. 이 파일은 공용 문구만
+따로 보고 싶거나, 새 장비 프롬프트를 만들 때 복사하려고 두는 원본 모음이다.
+
+------------------------------------------------------------------------------
+ 1. 공용 필수 문구 — 갑옷·투구·견갑·망토·표대 (입력 2장 권장: 01_front.png + 04_back.png)
+------------------------------------------------------------------------------
+=== 복사해서 붙여넣기 (공용 · 2장 입력) ===
+solid thickness, hollow armor shell only, empty interior, no human body, no mannequin, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+------------------------------------------------------------------------------
+ 2. 공용 필수 문구 — 마갑·마구 (입력 4장 권장: 01_front.png + 02_left.png + 03_right.png + 04_back.png)
+    대상 8폴더: 고구려 22·23 / 백제 12·13·14 / 신라 26·27·28
+------------------------------------------------------------------------------
+=== 복사해서 붙여넣기 (공용 · 4장 입력 · 마갑) ===
+solid thickness, hollow barding shell only, empty interior, no horse body, no horse head, no horse legs, no horse tail, no human body, no mannequin, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+------------------------------------------------------------------------------
+ 3. 공용 네거티브 프롬프트 (2장 입력 · 갑옷·투구·견갑·망토·표대용)
+    ※ 각 prompt.txt의 네거티브 블록 끝에는 장비별 추가 네거티브(투구 plume·crest, 견갑 body·torso 등)가 더 붙는다.
+------------------------------------------------------------------------------
+=== 복사해서 붙여넣기 (공용 네거티브 · 2장 입력) ===
+human body, mannequin, skin, face, head, hands, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, thin paper shell, open back holes
+=== 여기까지 ===
+
+------------------------------------------------------------------------------
+ 4. 공용 네거티브 프롬프트 (4장 입력 · 마갑·마구용 — 말 몸체·기수까지 차단)
+    ※ 각 prompt.txt의 네거티브 블록 끝에는 장비별 추가 네거티브(hindquarter plate, armor plate 등)가 더 붙는다.
+------------------------------------------------------------------------------
+=== 복사해서 붙여넣기 (공용 네거티브 · 4장 입력 · 마갑) ===
+human body, mannequin, skin, face, head, hands, horse body, horse head, horse legs, horse tail, hooves, rider, saddle bags, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, thin paper shell, open back holes
+=== 여기까지 ===
+
+------------------------------------------------------------------------------
+ 5. 3/4뷰 20° 보정 한 줄 문구
+    (2장 입력 장비를 어쩔 수 없이 4장으로 넣는 도구에서만, 메인 프롬프트 끝에 한 줄 덧붙임)
+------------------------------------------------------------------------------
+=== 복사해서 붙여넣기 (보정 한 줄) ===
+views 2 and 3 are 20-degree three-quarter diagonal views, not side views
+=== 여기까지 ===
+※ 4장 입력(마갑 8폴더)의 02_left·03_right는 실제 90° 측면이므로 이 문구를 붙이지 않는다.
+
+------------------------------------------------------------------------------
+ 6. 폴리곤 권장 (공통 한 줄)
+------------------------------------------------------------------------------
+원본 30K~50K(Quad 권장) → 블렌더 LOD0
+==============================================================================

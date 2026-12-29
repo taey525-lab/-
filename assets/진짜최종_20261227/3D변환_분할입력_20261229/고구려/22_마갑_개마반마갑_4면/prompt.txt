@@ -1,0 +1,52 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 고구려 22 · 마갑 개마 반마갑 (원본 7072)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+
+=== 복사해서 붙여넣기 (메인) ===
+Goguryeo half barding (ghost armor, no horse body): a polished steel horse-face chanfron with two round eye holes, a small conical top boss and riveted border; a lamellar neck guard of silver steel scales laced with dark red cord; a large lamellar chest and breast plate with red leather edging and buckled straps; a dark brown leather saddle with a dark red diamond-quilted pad, stirrups and leather girth; empty hollow interior. solid thickness, hollow barding shell only, empty interior, no horse body, no horse head, no horse legs, no horse tail, no human body, no mannequin, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, skin, face, head, hands, horse body, horse head, horse legs, horse tail, hooves, rider, saddle bags, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, thin paper shell, open back holes, stand, pedestal
+=== 여기까지 ===
+
+■ 입력 권장 파일: 01_front.png + 02_left.png + 03_right.png + 04_back.png (4장)
+■ 폴리곤 권장: 원본 30K~50K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+부위      : 마갑 (개마 반마갑)
+적용      : 6T 기병 계열 (6T 중장 개마병 · 6T 맥궁 기병)
+소스 시트 : assets/진짜최종_20261227/고구려/메시용_4면_턴어라운드/22_마갑_개마반마갑_4면.jpg (2048×1152)
+분할 뷰   : 01_front.png(정면) · 02_left.png(좌측면) · 03_right.png(우측면) · 04_back.png(뒷면)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 · 4컷 동일 스케일(최대 치수 800px, 여백 11.0%) · 중앙 정렬
+
+■ 권장 입력: 4장 입력 — 01_front.png(정면) + 02_left.png(좌측면) + 03_right.png(우측면) + 04_back.png(뒷면)
+   이 시트는 정면·좌측면·우측면·뒷면이 실제로 갖춰진 마갑 시트다 → 4장 멀티뷰로 넣는다.
+   (멀티뷰 순서는 도구가 요구하는 정면 → 옆 → 뒤 순서에 맞춘다. Meshy 멀티 이미지는 넣은 순서대로 뷰로 매핑되니
+    정면·뒤·좌·우 순서를 원하면 파일 순서를 바꿔 올려도 된다. 어느 쪽이든 01_front가 정면이다.)
+
+■ 메인 프롬프트 — 위 === 복사해서 붙여넣기 (메인) === 블록과 동일 (중복 생략)
+
+■ 네거티브 프롬프트 — 위 === 복사해서 붙여넣기 (네거티브) === 블록과 동일 (중복 생략)
+
+■ 추천 옵션 (2026-12 기준 일반 UI 기준 · 버전에 따라 명칭이 다를 수 있으니 업로드 화면에서 확인)
+   · 입력 이미지: 4장 · 배경은 #E9E9E9 단색 그대로 올린다(투명 PNG로 따로 누끼 칠 필요 없음)
+   · Symmetry: ON (좌우 대칭). 비대칭 매듭·디테일이 뭉개지면 OFF로 1회 재시도
+   · Meshy   : Image to 3D → Multi-image (4장: 정면·좌·우·뒤) · 최신 모델 · Topology Triangle · Polycount 8k~15k · PBR ON
+   · Tripo   : Image to 3D → Multi-view (4장) · 최신 모델 · Quad Remesh ON · Symmetry ON · Texture HD
+   · Rodin   : Multi-Image (4장) · Quality High · Quad Mesh ON · Symmetry ON
+   · Hunyuan3D: mv (4장) · steps 30~50 · guidance 5.0~5.5 · texture 1024
+   · 공통 후처리: Blender에서 리메시·A-포즈(60°) 팔 벌림 조정·불필요 파츠 제거 → 표준 6단계(제작방침 20261227)
+
+■ 비고
+   - 4장 입력 추천(01_front · 02_left · 03_right · 04_back): 실제 정면·좌측면·우측면·뒷면이 있는 마갑 시트.
+   - 말 몸체 없이 마갑만 담긴 고스트 시트(23과 다름).
+
+※ 공통 키워드(조명·구조·품질)와 공통 네거티브는 산출물 루트의 마스터 가이드
+   downloads/samguk-3d-split-20261229/PROMPTS_삼국_71장_3D변환_가이드_20261229_pickle.md §2 참고.
+
+
+------------------------------------------------------------------------------
+■ 입력 권장 파일: 01_front.png + 02_left.png + 03_right.png + 04_back.png (4장)
+■ 폴리곤 권장: 원본 30K~50K(Quad 권장) → 블렌더 LOD0
