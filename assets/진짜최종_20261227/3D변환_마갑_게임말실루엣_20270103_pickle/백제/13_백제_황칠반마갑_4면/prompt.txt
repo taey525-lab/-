@@ -1,0 +1,48 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 백제 13 · 백제 황칠 반마갑 (부분 마갑 · 게임말 실루엣 정합 · 앞절반 실루엣 · 안장-위-연속-갑옷)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 4장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+
+=== 복사해서 붙여넣기 (메인) ===
+Baekje yellow-lacquered half barding — FRONT-HALF horse armor, ghost armor with NO horse body, NO flag, NO flagpole, NO hindquarter armor: a short thick neck leaning 45 degrees forward; a glossy golden-yellow lacquered riveted chanfron bowed forward with round empty eye holes, a round forehead medallion boss and crimson trim; a seven to eight tier golden-yellow lacquered neck guard with a crimson arch at the bottom; large square-grid riveted golden-yellow lacquered chest and flank plates with a central ridge and crimson padded hem; the saddle is MOUNTED ON TOP OF CONTINUOUS ARMOR — the golden-yellow lacquered square-grid riveted plates run unbroken under and around the saddle from the chest to the rear end, and the yellow-lacquered and brown leather saddle with stirrups and girth rests on top of that lacquer armor (only a narrow crimson trim edge peeks at the hem — never a bare quilted cloth pad or smooth saddle cloth as body armor); the lacquer armor ENDS CLEANLY under/just behind the saddle — behind the saddle there is ONLY EMPTY SPACE: NO rump plates, NO lacquer dome, NO quilted rump pad, NO armored skirt; only thin dark-brown leather crupper straps with small iron rings and buckles trail back from the saddle into the empty space; a rounded semi-cylindrical torso; a level horizontal hem; an empty hollow interior, open at the back. solid thickness, hollow barding shell only, empty interior, no horse body, no horse head, no horse legs, no horse tail, no human body, no mannequin, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, skin, face, head, hands, horse body, horse head, horse legs, horse tail, hooves, rider, saddle bags, flag, flagpole, pennant, tail stick, back posts, ear stick, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, thin paper shell, open back holes, stand, pedestal, hindquarter armor, crupper, rump armor, croup armor, hindquarter plate, hindquarter skirt, armored rump dome, quilted cloth saddle pad covering the flank, bare cloth panel under the saddle, cloth saddle cloth as body armor, scale armor behind the saddle, crupper plate, lacquered rump plate, smooth saddle cloth panel
+=== 여기까지 ===
+
+■ 입력 권장 파일: 01_front.png + 02_left.png + 03_right.png + 04_back.png (4장)
+■ 폴리곤 권장: 원본 30K~50K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+부위      : 마갑 (황칠 반마갑)
+적용      : 5T~7T 기마 황칠철기(말+황칠 마갑)
+소스 시트 : assets/진짜최종_20261227/백제/메시용_4면_턴어라운드/13_백제_황칠반마갑_4면_pickle.png (1344×756)
+GitHub 원본 폴더 : 백제/13_백제_황칠반마갑_4면_pickle  (이 세트는 2027-01-03 게임말 실루엣 정합 재생성版)
+분할 뷰   : 01_front.png(정면) · 02_left.png(좌측면, 왼쪽 향함) · 03_right.png(우측면 = 02_left 수평 반전) · 04_back.png(뒷면)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 · 옆면 최대 길이 800px 기준 · 정면·뒷면은 옆면과 같은 높이로 스케일 · 4컷 중앙 정렬(512,512)
+기준 실루엣: tmp/magap_fix2/ref_7145_half.png (ref_7145_clean에서 안장 뒷선 뒤 엉덩이·후구 영역을 #C2C2C2로 지운 반마갑 전용 앞절반 실루엣 — 안장 바로 뒤 세로 절단)
+
+■ 권장 입력: 4장 입력 — 01_front.png(정면) + 02_left.png(좌측면) + 03_right.png(우측면) + 04_back.png(뒷면)
+   이 시트는 정면·좌측면·우측면·뒷면이 실제로 갖춰진 마갑 시트다 → 4장 멀티뷰로 넣는다.
+   (멀티뷰 순서는 도구가 요구하는 정면 → 옆 → 뒤 순서에 맞춘다. Meshy 멀티 이미지는 넣은 순서대로 뷰로 매핑되니
+    정면·뒤·좌·우 순서를 원하면 파일 순서를 바꿔 올려도 된다. 어느 쪽이든 01_front가 정면이다.)
+
+■ 메인 프롬프트 — 위 === 복사해서 붙여넣기 (메인) === 블록과 동일 (중복 생략)
+
+■ 네거티브 프롬프트 — 위 === 복사해서 붙여넣기 (네거티브) === 블록과 동일 (중복 생략)
+
+■ 추천 옵션 (2026-12 기준 일반 UI 기준 · 버전에 따라 명칭이 다를 수 있으니 업로드 화면에서 확인)
+   · 입력 이미지: 4장 · 배경은 #E9E9E9 단색 그대로 올린다(투명 PNG로 따로 누끼 칠 필요 없음)
+   · Symmetry: ON (좌우 대칭). 비대칭 장식이 뭉개지면 OFF로 1회 재시도
+   · Meshy   : Image to 3D → Multi-image (4장: 정면·좌·우·뒤) · 최신 모델 · Topology Triangle · Polycount 8k~15k · PBR ON
+   · Tripo   : Image to 3D → Multi-view (4장) · 최신 모델 · Quad Remesh ON · Symmetry ON · Texture HD
+   · Rodin   : Multi-Image (4장) · Quality High · Quad Mesh ON · Symmetry ON
+   · Hunyuan3D: mv (4장) · steps 30~50 · guidance 5.0~5.5 · texture 1024
+   · 공통 후처리: Blender에서 리메시·A-포즈(60°) 팔 벌림 조정·불필요 파츠 제거 → 표준 6단계(제작방침 20261227)
+
+■ 비고
+   - ✅ 2027-01-03 (3차) **앞절반 실루엣 전면 재생성 + 안장-위-연속-갑옷**: ref_7145_half.png + GitHub 원본 02_left.png 두 장만으로 02_left 생성. 02_left 800×433(H/L 0.541, 원본과 같은 뒤로 뻗은 얇은 가죽 꼬리 끈 하네스 3줄 포함 bbox 기준 — 몸통 판갑은 약 597px 폭).
+   - 안장 아래 몸통: 황칠 네모 리벳 판갑이 가슴→안장 밑→세로 절단선까지 끊김 없이 덮이고, 황칠·가죽 안장과 등자는 그 위에 얹힘. 진홍 누빔 천은 밑단 얇은 테두리로만.
+   - 안장 뒤는 텅 빈 허공 — 황칠 판갑·누빔 패드·후구 돔 0, 원본과 같은 얇은 가죽 꼬리 끈 하네스(작은 철고리·버클)만 뒤로 뻗음. 03_right는 02_left 수평 반전. 01_front·04_back은 새 02_left + GitHub 원본 01_front·04_back(열린 빈 속)으로 재생성, 높이=옆면 높이(433).
+   - 깃발·깃대·꼬리 막대·등 막대·귀 막대·말 몸체 0.

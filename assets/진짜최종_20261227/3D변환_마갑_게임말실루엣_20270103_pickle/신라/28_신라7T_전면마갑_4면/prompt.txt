@@ -1,0 +1,47 @@
+==============================================================================
+ 삼국 확장 모드 · 3D 변환 프롬프트 — 신라 28 · 신라 7T 전면마갑 (게임말 실루엣 정합 · 안장-위-연속-갑옷)
+==============================================================================
+▶ 사용법: ① 이 폴더의 사진 4장을 넣고 ② 아래 "복사해서 붙여넣기 (메인)" 블록을 그대로 붙여넣고 ③ 생성. (네거티브 칸이 있으면 "네거티브" 블록도 붙여넣기)
+
+=== 복사해서 붙여넣기 (메인) ===
+Silla 7T full barding (ghost armor, no horse body, no flag, no flagpole): a short thick neck leaning 45 degrees forward; a silver-iron chanfron bowed forward with red-brown leather trim, rivets and empty eye holes; a multi-tier iron neck guard with navy quilted lining; a silver-iron riveted breastplate with a raised twin-swirl motif at the chest center; riveted flank plates; a full hindquarter armor of riveted iron plates with a curved top plate, rectangular riveted plates and a narrow navy quilted skirt hem; the saddle is MOUNTED ON TOP OF CONTINUOUS ARMOR — the riveted silver-iron plates run unbroken over the whole torso (breastplate, flank under the saddle and rump) and a dark brown leather saddle with stirrups and reins rests on top of that plate armor (no navy quilted saddle pad; navy quilting only as the narrow hem lining); a rounded semi-cylindrical torso; a split front and rear skirt with a level horizontal hem; an empty hollow interior. solid thickness, hollow barding shell only, empty interior, no horse body, no horse head, no horse legs, no horse tail, no human body, no mannequin, flat even lighting, unlit base color, no baked shadows, clean game-ready silhouette, crisp edges, isolated on plain light gray background.
+=== 여기까지 ===
+
+=== 복사해서 붙여넣기 (네거티브) ===
+human body, mannequin, skin, face, head, hands, horse body, horse head, horse legs, horse tail, hooves, rider, saddle bags, flag, flagpole, pennant, tail stick, back posts, ear stick, baked shadows, harsh lighting, glossy blowout, text, watermark, floating debris, thin paper shell, open back holes, stand, pedestal, navy quilted saddle pad, quilted cloth pad covering the flank, cloth pad under saddle
+=== 여기까지 ===
+
+■ 입력 권장 파일: 01_front.png + 02_left.png + 03_right.png + 04_back.png (4장)
+■ 폴리곤 권장: 원본 30K~50K(Quad 권장) → 블렌더 LOD0
+
+==============================================================================
+부위      : 마갑 (전면 마갑)
+적용      : 7T 기마 (전면 마갑)
+소스 시트 : assets/진짜최종_20261227/신라/메시용_4면_턴어라운드/28_신라7T_전면마갑_4면_pickle.png (1344×756)
+GitHub 원본 폴더 : 신라/28_신라7T_전면마갑_4면_pickle  (이 세트는 2027-01-03 게임말 실루엣 정합 재생성版)
+분할 뷰   : 01_front.png(정면) · 02_left.png(좌측면, 왼쪽 향함) · 03_right.png(우측면 = 02_left 수평 반전) · 04_back.png(뒷면)
+출력 규격 : 1024×1024 PNG · 배경 #E9E9E9 · 옆면 최대 길이 800px 기준 · 정면·뒷면은 옆면과 같은 높이로 스케일 · 4컷 중앙 정렬(512,512)
+기준 실루엣: tmp/magap_new/ref_7145_clean.png (게임 말 3D 실루엣, 꼬리 막대·등 막대·귀 막대는 제거해 적용)
+
+■ 권장 입력: 4장 입력 — 01_front.png(정면) + 02_left.png(좌측면) + 03_right.png(우측면) + 04_back.png(뒷면)
+   이 시트는 정면·좌측면·우측면·뒷면이 실제로 갖춰진 마갑 시트다 → 4장 멀티뷰로 넣는다.
+   (멀티뷰 순서는 도구가 요구하는 정면 → 옆 → 뒤 순서에 맞춘다. Meshy 멀티 이미지는 넣은 순서대로 뷰로 매핑되니
+    정면·뒤·좌·우 순서를 원하면 파일 순서를 바꿔 올려도 된다. 어느 쪽이든 01_front가 정면이다.)
+
+■ 메인 프롬프트 — 위 === 복사해서 붙여넣기 (메인) === 블록과 동일 (중복 생략)
+
+■ 네거티브 프롬프트 — 위 === 복사해서 붙여넣기 (네거티브) === 블록과 동일 (중복 생략)
+
+■ 추천 옵션 (2026-12 기준 일반 UI 기준 · 버전에 따라 명칭이 다를 수 있으니 업로드 화면에서 확인)
+   · 입력 이미지: 4장 · 배경은 #E9E9E9 단색 그대로 올린다(투명 PNG로 따로 누끼 칠 필요 없음)
+   · Symmetry: ON (좌우 대칭). 비대칭 장식이 뭉개지면 OFF로 1회 재시도
+   · Meshy   : Image to 3D → Multi-image (4장: 정면·좌·우·뒤) · 최신 모델 · Topology Triangle · Polycount 8k~15k · PBR ON
+   · Tripo   : Image to 3D → Multi-view (4장) · 최신 모델 · Quad Remesh ON · Symmetry ON · Texture HD
+   · Rodin   : Multi-Image (4장) · Quality High · Quad Mesh ON · Symmetry ON
+   · Hunyuan3D: mv (4장) · steps 30~50 · guidance 5.0~5.5 · texture 1024
+   · 공통 후처리: Blender에서 리메시·A-포즈(60°) 팔 벌림 조정·불필요 파츠 제거 → 표준 6단계(제작방침 20261227)
+
+■ 비고
+   - ✅ 2027-01-03 (3차) **안장-위-연속-갑옷**: 2차 옆면(800×503, H/L 0.629)의 실루엣·쌍소용돌이 흉갑·후구 판갑·남색 밑단 안감을 그대로 두고, 안장을 감싸던 **남색 다이아몬드 누빔 패드만 제거 → 같은 리벳 은철 판갑으로 교체**. 검정·진갈색 가죽 안장은 그 위에.
+   - 실루엣 유지 확인: 2차 옆면과 실루엣 IoU 0.985(bbox 800×503 동일). 03_right = 02_left 수평 반전.
+   - 01_front·04_back도 새 02_left + GitHub 원본 01_front·04_back 기준으로 재생성(높이=옆면 높이 503).
